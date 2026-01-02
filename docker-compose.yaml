@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  postgres-training:
+    image: postgres:13
+    container_name: postgres_training_container
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: training_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./dataset/setup.sql:/docker-entrypoint-initdb.d/setup.sql
+    restart: always

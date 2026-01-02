@@ -41,11 +41,26 @@ Contains transactional sales data. **Note: This table contains intentional data 
 
 ## 🗓️ Training Roadmap (How to Study)
 
-### ✅ Phase 1: Setup (15 Minutes)
+
+### 🐳 Docker Setup (Optional)
+If you prefer using Docker instead of installing PostgreSQL locally:
+1.  Ensure Docker Desktop is running.
+2.  Open a terminal in this folder.
+3.  Run: `docker-compose up -d`
+4.  Data will be automatically loaded!
+5.  Connect using:
+    *   **Host**: localhost
+    *   **Port**: 5432
+    *   **User**: user
+    *   **Password**: password
+    *   **Database**: training_db
+
+### ✅ Phase 1: Setup (Manual Method)
 1.  Open your SQL Tool (pgAdmin / DBeaver).
 2.  Open `setup.sql`.
 3.  Run the script to create the tables.
 4.  Verify by running: `SELECT * FROM Orders;`
+
 
 ### ✅ Phase 2: SQL Mastery (Day 1 & 2)
 **Goal**: Learn to extract and clean data.
@@ -62,6 +77,12 @@ Contains transactional sales data. **Note: This table contains intentional data 
 **Step 3: Advanced Cleaning (Module 4)**
 *   *Challenge*: Create a clean dataset for Power BI.
 *   *Action*: Write the "Capstone Part A" query to remove duplicates and orphans.
+
+**Step 4: LeetCode Challenge (Bonus)**
+*   *Challenge*: **Rising Temperature (LeetCode 197)**. Find all dates' Ids with higher temperatures compared to its previous dates (yesterday).
+*   *Action*: Write a query using `JOIN` and `DATE_ADD()` (or equivalent date function).
+*   *Data*: Use the `Weather` table in `setup.sql`.
+*   *Reference*: See the solution at the end of `SQL_Solutions.sql`.
 
 ### ✅ Phase 3: Power BI Implementation (Day 3 & 4)
 **Goal**: Build the "Quarterly Business Review" Dashboard.
