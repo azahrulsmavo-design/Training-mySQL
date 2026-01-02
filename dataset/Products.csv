@@ -1,0 +1,11 @@
+ProductID,Category,SubCategory,ProductName,UnitCost
+P001,Electronics,Phones,TechPhone X,400
+P002,Electronics,Phones,TechPhone Mini,250
+P003,Electronics,Laptops,TechPro Laptop,800
+P004,Furniture,Chairs,ErgoChair,150
+P005,Furniture,Tables,Oak Desk,300
+P006,Office Supplies,Binders,Clear Binder,5
+P007,Office Supplies,Art,Markers Set,12
+P008,Electronics,Accessories,Wireless Mouse,25
+P009,Electronics,Accessories,Mechanical Keyboard,80
+P010,Furniture,Furnishings,Desk Lamp,45
